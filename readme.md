@@ -6,6 +6,20 @@ A collection of tools built to streamline student testing operations for Chicago
 
 ## Projects
 
+### [daily-assignment-sheet](https://github.com/IITCheckIN/daily-assignment-sheet)
+**Daily staff assignment sheet builder**
+Reads the When To Work schedule and builds the day’s “who is doing what, where” sheet by session, with examiners and proctors placed in rooms. Drag and drop to adjust, undo/redo, print or copy to Excel. One HTML file, everything stays on the computer.
+`HTML` `JavaScript`
+
+---
+
+### [incident-report-catalyst](https://github.com/IITCheckIN/incident-report-catalyst)
+**Incident report helper**
+Paste the day’s roster, search for a student, and open the incident report Google Form already filled in. One HTML file, the roster never leaves the computer.
+`HTML` `JavaScript`
+
+---
+
 ### [barcode-batch-scanner](https://github.com/IITCheckIN/barcode-batch-scanner)
 **Mobile-first barcode & QR scanning app**
 Scan and track barcodes in real time during testing sessions. Generates unique batch codes per person, detects duplicates, and stores all scans in MongoDB. Includes an admin dashboard with search, filtering, and CSV export.
